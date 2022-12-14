@@ -1,6 +1,6 @@
 Welcome to the RW_ModularizationWeapon wiki!
 
-![Preview](https://github.com/RW-NodeTree/RW_ModularizationWeapon/RW_ModularizationWeapon/PackUp/About/Preview.png "Preview")
+![Preview](https://github.com/RW-NodeTree/RW_ModularizationWeapon/PackUp/About/Preview.png "Preview")
 # RW - Modularization Weapon
 **A mod for the game Rimworld, base by RW_NodeTree.**
 
