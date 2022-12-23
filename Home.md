@@ -1,6 +1,4 @@
-Welcome to the RW_ModularizationWeapon wiki!
-
-![Preview](https://github.com/RW-NodeTree/RW_ModularizationWeapon/PackUp/About/Preview.png "Preview")
+![Preview](/RW_ModularizationWeapon/PackUp/About/Preview.png "Preview")
 # RW - Modularization Weapon
 **A mod for the game Rimworld, base by RW_NodeTree.**
 
@@ -33,7 +31,7 @@ export RW_HOME="D:\SteamLibrary\steamapps\common\RimWorld"
 </Reference>
 ```
 
-4 Replace all path perfix with `"D:\SteamLibrary\steamapps\workshop\content\294100"` /RW_ModularizationWeaponyuor `RimWorld SteamLibrary WorkShop Root` in `RW_ModularizationWeapon/RW_ModularizationWeapon.csproj`.
+4 Replace all path perfix with `"D:/SteamLibrary/steamapps/workshop"` yuor `RimWorld SteamLibrary WorkShop Root` in `RW_ModularizationWeapon/RW_ModularizationWeapon.csproj`.
 
 **from**
 
@@ -46,19 +44,16 @@ export RW_HOME="D:\SteamLibrary\steamapps\common\RimWorld"
 
 ``` xml
 <Reference Include="0Harmony">
-    <HintPath>(Your RimWorld SteamLibrary WorkShop Root)\2009463077\Current\Assemblies\0Harmony.dll</HintPath>
+    <HintPath>(Your RimWorld SteamLibrary WorkShop Root)\294100\2009463077\Current\Assemblies\0Harmony.dll</HintPath>
 </Reference>
 ```
 5 Now you can compile. And mod will auto copy to your `RimWorld Mod Directory`
 
 ---
-## Content :
-> - [Create Weapon](Docs/Create_Weapon.md)
-> - [Create Part](Docs/Create_Part.md)
-> - [Create Sub Weapon](Docs/Create_Sub_Weapon.md)
-
 ## Base Usage
 
 This mod allow create weapon with traditional method and modify with `Machining table` or other `Modify Port` set in the mod. And also, some port probably will not allow to modify some weapon, that depand with moder set.
 
 To modify weapon, select a colonist first, then right click `Modify Port` select `Start Modify Weapon`.
+
+## Checking More Detial On Our [Docs](https://rw-nodetree.github.io/RW_ModularizationWeapon/)
